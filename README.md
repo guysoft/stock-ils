@@ -2,6 +2,8 @@
 
 View stock closing prices in Israeli Shekels (ILS) with interactive charts.
 
+![screenshot](media/screenshot.png)
+
 Fetches daily closing prices from Yahoo Finance, multiplies by the USD/ILS exchange rate for each trading day, and displays an interactive Plotly chart.
 
 ## Setup
